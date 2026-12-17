@@ -155,3 +155,22 @@ form > fieldset > fieldset p[id^="ayuda"] {
     margin-right: var(--e2);
   }
 }
+
+/* ---------------------------------------------------------------------
+   5. Casillas de las condiciones
+      La casilla y su etiqueta, lado a lado aunque el texto ocupe varias
+      líneas.
+   --------------------------------------------------------------------- */
+
+input[type="checkbox"] {
+  flex-shrink: 0;
+  width: 1.5rem;
+  height: 1.5rem;
+  margin: 0;
+  accent-color: var(--primario);
+}
+
+form > fieldset > p:has(> input[type="checkbox"]) > label {
+  margin: 0;
+  font-weight: 400;
+}
