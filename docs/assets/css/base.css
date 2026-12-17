@@ -162,7 +162,44 @@
       Las opciones en fila con gap; la página actual se marca con
       aria-current="page", que además la anuncia el lector de pantalla.
    --------------------------------------------------------------------- */
+   nav {
+      padding: var(--e2);
+      background-color: var(--superficie);
+      border-bottom: var(--borde);
+   }
 
+   nav h2 {
+      margin: 0 0 var(--e1);
+      font-size: 0.9rem;
+      color: var(--texto-suave);
+   }
+
+   nav ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--e1);
+      margin: 0;
+      padding: 0;
+      list-style: none;
+   }
+
+   nav a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: var(--e1) var(--e2);
+      border: 1px solid var(--borde);
+      border-radius: var(--radio);
+      color: var(--tinta);
+      font-weight: 700;
+      text-decoration: none;
+   }
+
+   nav a[aria-current="page"] {
+      background-color: var(--primario);
+      border-color: var(--primario);
+      color: var(--sobre-primario);
+   }
 
 /* ---------------------------------------------------------------------
    7. Distribución general con Grid
