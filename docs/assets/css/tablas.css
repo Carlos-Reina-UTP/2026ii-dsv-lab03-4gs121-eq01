@@ -77,3 +77,28 @@ thead th[colspan] {
 tbody tr:nth-child(even) {
   background-color: var(--fila);
 }
+
+/* ---------------------------------------------------------------------
+   4. Columna de títulos fija al desplazarse
+      Cuando el contenedor se desplaza en horizontal, el título del libro
+      se queda a la vista (position: sticky dentro del contenedor). Necesita
+      fondo opaco para tapar las celdas que pasan por debajo.
+   --------------------------------------------------------------------- */
+tbody th[scope="row"] {
+  position: sticky;
+  left: 0;
+  min-width: 9rem;
+  background-color: var(--superficie);
+  box-shadow: inset -1px 0 0 var(--borde);
+}
+
+tbody tr:nth-child(even) th[scope="row"] {
+  background-color: var(--fila);
+}
+
+thead tr:first-child th:first-child {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  background-color: var(--cabecera);
+}
