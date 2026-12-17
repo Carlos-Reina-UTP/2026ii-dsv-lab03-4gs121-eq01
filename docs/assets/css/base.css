@@ -235,7 +235,45 @@
 /* ---------------------------------------------------------------------
    8. Contenido: secciones, listas, cita y lateral
    --------------------------------------------------------------------- */
+   main section {
+      margin-bottom: var(--e4);
+   }
 
+   main section > h2 {
+      padding-bottom: var(--e1);
+      border-bottom: 3px solid var(--primario);
+   }
+
+   main p, main li {
+      max-width: 65ch;
+   }
+
+   dfn {
+      font-style: normal;
+      font-weight: 700;
+      color: var(--primario);
+   }
+
+   abbr[title] {
+      text-decoration: underline dotted;
+      cursor: help;
+   }
+
+   blockquote {
+      margin: var(--e2) 0;
+      padding: var(--e1) var(--e2);
+      border-left: 4px solid var(--acento);
+      background-color: var(--superficie);
+   }
+
+   main aside {
+      padding: var(--e2);
+      background-color: var(--superficie);
+      border: 1px solid var(--borde);
+      border-top: 4px solid var(--primario);
+      border-radius: var(--radio);
+   }
+   
 
 /* ---------------------------------------------------------------------
    9. Pie
