@@ -206,7 +206,31 @@
       El main se centra con un ancho máximo (estrategia híbrida). En la
       portada, que tiene <aside>, desde 64em el lateral va a la derecha.
    --------------------------------------------------------------------- */
+   main {
+      max-width: 75rem;
+      margin-inline: auto;
+      padding: var(--e3) var(--e2);
+   }
 
+   @media (width >= 64em) {
+      main:has(> aside) {
+         display: grid;
+         grid-template-columns: minmax(0, 1fr) 18rem;
+         column-gap: var(--e4);
+         align-items: start;
+      }
+
+      main:has(> aside) > :not(aside){
+         grid-column: 1;
+      }
+
+      main > aside {
+         grid-column: 2;
+         grid-row: 1 / span 4;
+         position: sticky;
+         top: var(--e2);
+      }
+   }
 
 /* ---------------------------------------------------------------------
    8. Contenido: secciones, listas, cita y lateral
