@@ -87,7 +87,17 @@
 /* ---------------------------------------------------------------------
    3. Base del documento
    --------------------------------------------------------------------- */
+   *, *::before, *::after {box-sizing: border-box;}
 
+   body{
+      margin: 0;
+      background: var(--fondo);
+      color: var(--tinta);
+      font-family: var(--fuente-texto);
+      line-height: 1.6;
+   }
+   h1, h2, h3,legend, caption {font-family: var(--fuente-titulo);}
+   h2 {font-size: clamp(1.25rem, 1rem + 1.5vw, 1.75rem);}
 
 /* ---------------------------------------------------------------------
    4. Enlace para saltar al contenido y foco visible
