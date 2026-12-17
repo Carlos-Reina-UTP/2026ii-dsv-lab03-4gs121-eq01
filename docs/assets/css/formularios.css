@@ -42,3 +42,27 @@ form p[id^="ayuda"] {
   font-size: 0.9rem;
 }
 
+/* ---------------------------------------------------------------------
+   2. Campos de texto, fecha y área de texto
+   --------------------------------------------------------------------- */
+label {
+  display: block;
+  font-weight: 700;
+}
+
+input:not([type="radio"]):not([type="checkbox"]),
+textarea {
+  width: 100%;
+  max-width: 40rem;
+  min-height: 44px;
+  padding: var(--e1) var(--e2);
+  font: inherit;
+  color: var(--tinta);
+  background-color: var(--superficie);
+  border: 1px solid var(--borde-campo);
+  border-radius: var(--radio);
+}
+
+textarea {
+  resize: vertical;
+}
