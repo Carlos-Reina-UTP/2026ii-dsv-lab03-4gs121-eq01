@@ -128,7 +128,34 @@
       Flexbox con wrap: en el teléfono, logotipo y título en una línea y
       los datos del equipo debajo; en pantallas anchas, todo en fila.
    --------------------------------------------------------------------- */
+   body > header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--e2);
+      padding: var(--e3) var(--e2);
+      background-color: var(--cabecera);
+      color: var(--sobre-cabecera);
+   }
 
+   header hgroup {
+      flex: 1 1 14rem;
+   }
+
+   header h1, header p {
+      margin: 0;
+   }
+
+   header hgroup p {
+      color: var(--acento);
+      font-weight: 700;
+   }
+   
+   header > p {
+      padding-left: var(--e2);
+      border-left: 3px solid var(--acento);
+      font-size: 0.9rem;
+   }
 
 /* ---------------------------------------------------------------------
    6. Menú del sitio
