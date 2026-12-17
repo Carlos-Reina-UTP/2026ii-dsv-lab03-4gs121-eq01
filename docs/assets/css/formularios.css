@@ -174,3 +174,20 @@ form > fieldset > p:has(> input[type="checkbox"]) > label {
   margin: 0;
   font-weight: 400;
 }
+
+/* ---------------------------------------------------------------------
+   6. Estados
+      :user-invalid solo se activa después de que el usuario toca el
+      campo o intenta enviar: no marca en rojo un formulario recién
+      abierto. El borde más grueso no depende solo del color.
+   --------------------------------------------------------------------- */
+input:user-invalid,
+textarea:user-invalid {
+  border: 2px solid var(--error);
+  background-color: var(--error-fondo);
+}
+
+input[type="checkbox"]:user-invalid {
+  outline: 2px solid var(--error);
+  outline-offset: 2px;
+}
