@@ -25,3 +25,30 @@ div[role="region"] {
   margin-block: var(--e3);
 }
 
+/* ---------------------------------------------------------------------
+   2. Tabla, título y celdas
+   --------------------------------------------------------------------- */
+table {
+  width: 100%;
+  min-width: 40rem;
+  border-collapse: collapse;
+  border: 1px solid var(--borde);
+}
+
+#mis-prestamos table {
+  min-width: 32rem;
+}
+
+caption {
+  padding: var(--e2) var(--e3);
+  text-align: left;
+  font-family: var(--fuente-titulo);
+  font-weight: 700;
+}
+
+th,
+td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--borde-campo);
+}
