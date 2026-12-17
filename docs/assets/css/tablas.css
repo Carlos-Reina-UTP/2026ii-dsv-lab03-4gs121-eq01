@@ -123,3 +123,23 @@ thead tr:first-child th:first-child {
   font-weight: 700;
   border-left: 4px solid var(--error);
 }
+
+/* ---------------------------------------------------------------------
+   6. Pie de la tabla
+   --------------------------------------------------------------------- */
+tfoot {
+  font-weight: 700;
+  background-color: var(--superficie);
+}
+
+tfoot th,
+tfoot td {
+  border-top: 2px solid var(--tinta);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+tfoot th:first-child,
+tfoot td:first-child {
+  text-align: left;
+}
