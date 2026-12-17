@@ -102,3 +102,24 @@ thead tr:first-child th:first-child {
   z-index: 2;
   background-color: var(--cabecera);
 }
+
+/* ---------------------------------------------------------------------
+   5. Números y estados
+      Las cantidades se alinean a la derecha y con cifras del mismo
+      ancho, para compararlas en columna. El dato ya está en el texto
+      (0, 3 de 3): el color y el fondo solo lo realzan.
+   --------------------------------------------------------------------- */
+#catalogo tbody td:nth-child(n + 3),
+#mis-prestamos tbody td:nth-child(2),
+#mis-prestamos tbody td:last-child {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.agotado,
+.limite {
+  background-color: var(--error-fondo);
+  color: var(--error);
+  font-weight: 700;
+  border-left: 4px solid var(--error);
+}
