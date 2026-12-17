@@ -273,12 +273,26 @@
       border-top: 4px solid var(--primario);
       border-radius: var(--radio);
    }
-   
+
 
 /* ---------------------------------------------------------------------
    9. Pie
    --------------------------------------------------------------------- */
+   body > footer {
+      padding: var(--e3) var(--e2);
+      background-color: var(--cabecera);
+      color: var(--sobre-cabecera);
+   }
 
+   footer a {
+      display: inline-block;
+      min-height: 24px;
+      color: var(--sobre-cabecera);
+   }
+
+   footer a:focus-visible {
+      outline-color: var(--acento);
+   }
 
 /* ---------------------------------------------------------------------
    10. Preferencias del usuario
