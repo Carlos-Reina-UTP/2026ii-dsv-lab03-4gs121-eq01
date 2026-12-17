@@ -52,3 +52,28 @@ td {
   text-align: left;
   border-bottom: 1px solid var(--borde-campo);
 }
+
+/* ---------------------------------------------------------------------
+   3. Encabezados de dos niveles y filas alternas
+      thead con el color de la cabecera del sitio; el encabezado común
+      (scope="colgroup") se centra sobre sus dos columnas.
+   --------------------------------------------------------------------- */
+thead th {
+  background-color: var(--cabecera);
+  color: var(--sobre-cabecera);
+}
+
+thead th[colspan] {
+  text-align: center;
+  border-bottom: 2px solid var(--acento);
+}
+
+#catalogo thead tr:first-child th:nth-child(n + 3):not([colspan]),
+#catalogo thead tr + tr th,
+#mis-prestamos thead th:last-child {
+  text-align: right;
+}
+
+tbody tr:nth-child(even) {
+  background-color: var(--fila);
+}
